@@ -1,4 +1,4 @@
-FROM taccwma/core-cms:v4.41.0-rc4
+FROM taccwma/core-cms:v4.41.0
 
 WORKDIR /code
 
